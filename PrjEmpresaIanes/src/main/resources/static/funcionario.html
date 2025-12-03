@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ianes</title>
+</head>
+
+<body>
+
+    <div class="w3-container">
+        <h1>Empresa Ianes</h1>
+    </div>
+
+	<div class="w3-bar w3-black">
+	       <a href="index.html" class="w3-bar-item w3-button">Home</a>
+	       <a href="setor.html" class="w3-bar-item w3-button">Setor</a>
+	       <a href="funcionario.html" class="w3-bar-item w3-button">Funcionario</a>
+	   </div>
+    <div class="central">
+        <div id="cadastro">
+            <form id="cadastroForm">
+                <label for="nomeFunc">Nome:</label>
+                <input type="text" id="nomeFunc" name="nomeFunc" required>
+
+                <label for="salario">Salário R$:</label>
+                <input type="number" id="salario" name="salario" step="0.01" required>
+
+                <label for="idSetor">ID do Setor:</label>
+                <input type="number" id="idSetor" name="idSetor" required>
+
+                <button type="button" onclick="cadastrarFuncionario(event)">Cadastrar</button>
+            </form>
+
+            <h2>Lista de Funcionários</h2>
+            <input type="text" id="searchNome" placeholder="Pesquisar por nome">
+            <button type="button" onclick="pesquisarFuncionario()">Pesquisar</button>
+
+            <table id="funcionarios-tabela" class="blueTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>Salário</th>
+                        <th>Setor</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+
+        </div>
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
