@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ianes</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="dependente.css">
+</head>
+<body>
+    <header>
+        <h1>Empresa Ianes</h1>
+    </header>
+
+	<nav class="w3-bar w3-black">
+	       <a href="index.html" class="item">Home</a>
+	       <a href="setor.html" class="item">Setor</a>
+	       <a href="funcionario.html" class="item">Funcionario</a>
+	       <a href="dependente.html" class="item">Dependente</a>
+    </nav>
+    <div class="central">
+        <div id="cadastro">
+            <h2 class="titulo1">Cadastro de dependente</h2>
+            <form id="cadastroForm">
+                <label for="nomeDep">Nome do dependente:</label>
+                <input type="text" id="nomeDep" name="nomeDep" required><br>
+
+                <label for="IdFunc">ID do funcionario: </label>
+                <input type="number" id="idFunc" name="idFunc" required><br>
+
+                <button type="button" onclick="cadastrarDependente(event)">Cadastrar</button>
+            </form>
+
+            <h2 class="titulo2">Remoção de dependente</h2>
+            <form id="deletarDep">
+                <label for="idDep">ID do dependente: </label>
+                <input type="number" id="idDep" name="idDep" required>
+
+                <button type="button" onclick="deletarDependente(event)">Deletar</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        Todos os direitos reservados - Empresa Ianes 2025
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

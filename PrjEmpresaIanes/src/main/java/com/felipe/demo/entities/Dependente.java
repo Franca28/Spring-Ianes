@@ -21,10 +21,11 @@ public class Dependente {
 	
 	public Dependente() {
 	}
-	
-	public Dependente(Long idDep, String nomeDep) {
+
+	public Dependente(Long idDep, String nomeDep, Funcionario funcionario) {
 		this.idDep = idDep;
 		this.nomeDep = nomeDep;
+		this.funcionario = funcionario;
 	}
 
 	public Long getIdDep() {
@@ -41,6 +42,14 @@ public class Dependente {
 
 	public void setNomeDep(String nomeDep) {
 		this.nomeDep = nomeDep;
+	}
+
+	public Funcionario getFuncionario() {
+		return funcionario;
+	}
+
+	public void setFuncionario(Funcionario funcionario) {
+		this.funcionario = funcionario;
 	}
 	
 }

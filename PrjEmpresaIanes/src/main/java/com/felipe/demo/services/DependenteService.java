@@ -27,4 +27,8 @@ public class DependenteService {
 	public List<Dependente> getAllDependente() {
 		return dependenteRepository.findAll();
 	}
+	
+	public void deleteByIdDependente(Long id) {
+		dependenteRepository.deleteById(id);
+	}
 }

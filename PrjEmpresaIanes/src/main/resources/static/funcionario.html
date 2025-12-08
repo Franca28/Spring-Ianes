@@ -5,22 +5,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ianes</title>
+    <link rel="stylesheet" href="funcionario.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
 </head>
 
 <body>
 
-    <div class="w3-container">
+    <header>
         <h1>Empresa Ianes</h1>
-    </div>
+    </header>
 
-	<div class="w3-bar w3-black">
-	       <a href="index.html" class="w3-bar-item w3-button">Home</a>
-	       <a href="setor.html" class="w3-bar-item w3-button">Setor</a>
-	       <a href="funcionario.html" class="w3-bar-item w3-button">Funcionario</a>
-	   </div>
+    <nav class="w3-bar w3-black">
+        <a href="index.html" class="item">Home</a>
+        <a href="setor.html" class="item">Setor</a>
+        <a href="funcionario.html" class="item">Funcionario</a>
+        <a href="dependente.html" class="item">Dependente</a>
+    </nav>
+
     <div class="central">
         <div id="cadastro">
             <form id="cadastroForm">
+                <h2>Cadastro de funcionario</h2>
+
                 <label for="nomeFunc">Nome:</label>
                 <input type="text" id="nomeFunc" name="nomeFunc" required>
 
@@ -33,25 +39,29 @@
                 <button type="button" onclick="cadastrarFuncionario(event)">Cadastrar</button>
             </form>
 
-            <h2>Lista de Funcionários</h2>
-            <input type="text" id="searchNome" placeholder="Pesquisar por nome">
-            <button type="button" onclick="pesquisarFuncionario()">Pesquisar</button>
+            <div class="lista">
+                <h2>Lista de Funcionários</h2>
+                <input type="text" id="searchNome" placeholder="Pesquisar por nome">
+                <button type="button" onclick="pesquisarFuncionario()">Pesquisar</button>
 
-            <table id="funcionarios-tabela" class="blueTable">
-                <thead>
-                    <tr>
-                        <th>ID</th>
-                        <th>Nome</th>
-                        <th>Salário</th>
-                        <th>Setor</th>
-                    </tr>
-                </thead>
-                <tbody></tbody>
-            </table>
-
+                <table id="funcionarios-tabela" class="blueTable">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nome</th>
+                            <th>Salário</th>
+                            <th>Setor</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
         </div>
     </div>
 
+    <footer>
+        Todos os direitos reservados - Empresa Ianes 2025
+    </footer>
 
     <script src="main.js"></script>
 </body>
